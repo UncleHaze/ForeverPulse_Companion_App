@@ -1,0 +1,7 @@
+app/__pycache__/
+app/build/
+app/dist/
+app/*.ico
+app/*.png
+*.pyc
+Thumbs.db
