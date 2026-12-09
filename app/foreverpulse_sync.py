@@ -38,7 +38,7 @@ WORKER_URL = "https://flipforever-sync.flipforever.workers.dev"
 # Public app id. The worker checks this header, then the payload schema and timestamp.
 CLIENT_KEY = "ForeverPulseCloudData"
 CLOUD_FILE = os.path.join("Modules", "Economy", "CloudData.lua")
-GITHUB_URL = "https://github.com/ForeverPulse/ForeverPulse/releases"
+GITHUB_URL = "https://github.com/UncleHaze/ForeverPulse_Companion_App/releases"
 DEFAULT_ROOTS = [
 	os.path.join(os.environ.get("ProgramFiles(x86)") or r"C:\Program Files (x86)", "World of Warcraft", "_forever_"),
 	os.path.join(os.environ.get("ProgramFiles") or r"C:\Program Files", "World of Warcraft", "_forever_"),
